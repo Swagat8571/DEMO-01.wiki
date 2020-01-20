@@ -1,0 +1,8 @@
+
+|sl.no|branch|
+| 01  | ECE  |
+| 02  | EEE  |
+| 03  | CSE  |
+| 04  | MECH |
+
+***!https://en.m.wikipedia.org/wiki/File:B.V._Bhoomaraddi_College_of_Engineering_and_Technology.jpg(BVB)!
